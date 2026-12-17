@@ -8,7 +8,7 @@ app.use(bodyParser.json());
 // ==========================
 // ENVIRONMENT VARIABLES
 // ==========================
-const SECRET_KEY = process.env.SECRET_KEY || "MDMDx2210"; // untuk Roblox
+const SECRET_KEY = process.env.SECRET_KEY || "SeaGlow"; // untuk Roblox
 const ROBLOX_API = process.env.ROBLOX_API; // endpoint Roblox HTTP
 const PORT = process.env.PORT || 3000;
 
